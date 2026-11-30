@@ -1,0 +1,6 @@
+export const SCALE_DENOMINATOR = 70;
+export const SCALE_RATIO = 1 / SCALE_DENOMINATOR;
+export const REFERENCE_HUMAN_HEIGHT_M = 1.70;
+export const REFERENCE_EYE_HEIGHT_M = 1.60;
+export const SCALED_EYE_HEIGHT_UNITS = REFERENCE_EYE_HEIGHT_M * SCALE_RATIO;
+export { EXPERIMENT_DURATION_SEC } from './eeg-data.js';
